@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 90">
+  <!-- Bread boule icon (left) -->
+  <!-- Crust shadow -->
+  <circle cx="45" cy="48" r="36" fill="#C8891E"/>
+  <!-- Bread surface -->
+  <circle cx="45" cy="45" r="34" fill="#F5C518"/>
+  <!-- Highlight -->
+  <ellipse cx="36" cy="35" rx="16" ry="12" fill="#FFE566" opacity="0.6"/>
+  <!-- Score marks -->
+  <path d="M 20 38 Q 45 26 70 38" fill="none" stroke="#B8781A" stroke-width="3" stroke-linecap="round" opacity="0.8"/>
+  <path d="M 20 52 Q 45 41 70 52" fill="none" stroke="#B8781A" stroke-width="3" stroke-linecap="round" opacity="0.8"/>
+  <path d="M 38 20 Q 28 45 38 70" fill="none" stroke="#B8781A" stroke-width="3" stroke-linecap="round" opacity="0.8"/>
+  <path d="M 52 20 Q 62 45 52 70" fill="none" stroke="#B8781A" stroke-width="3" stroke-linecap="round" opacity="0.8"/>
+  <!-- Green coin badge -->
+  <circle cx="70" cy="68" r="13" fill="#4CAF7D"/>
+  <text x="70" y="73" text-anchor="middle" font-family="Georgia, serif" font-size="13" font-weight="bold" fill="#FFF8EE">$</text>
+
+  <!-- Wordmark: "dough" -->
+  <text
+    x="100" y="62"
+    font-family="'Nunito', 'Varela Round', 'Arial Rounded MT Bold', sans-serif"
+    font-size="52"
+    font-weight="800"
+    letter-spacing="-1"
+    fill="#3D2400"
+  >dough</text>
+
+  <!-- Underline accent in green -->
+  <rect x="100" y="72" width="228" height="5" rx="2.5" fill="#4CAF7D" opacity="0.7"/>
+</svg>

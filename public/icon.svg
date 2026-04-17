@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- Rounded square background -->
+  <rect width="512" height="512" rx="114" fill="#FFF8EE"/>
+
+  <!-- Bread crust shadow ring -->
+  <circle cx="256" cy="264" r="188" fill="#C8891E"/>
+
+  <!-- Main bread surface -->
+  <circle cx="256" cy="256" r="183" fill="#F5C518"/>
+
+  <!-- Warm gradient highlight top-left -->
+  <ellipse cx="205" cy="198" rx="95" ry="68" fill="#FFE566" opacity="0.55"/>
+
+  <!-- Score marks: classic boule cross-hatch (4 curved lines) -->
+  <!-- Horizontal pair -->
+  <path d="M 145 218 Q 256 168 367 218" fill="none" stroke="#B8781A" stroke-width="10" stroke-linecap="round" opacity="0.75"/>
+  <path d="M 145 300 Q 256 252 367 300" fill="none" stroke="#B8781A" stroke-width="10" stroke-linecap="round" opacity="0.75"/>
+  <!-- Vertical pair -->
+  <path d="M 218 145 Q 170 256 218 367" fill="none" stroke="#B8781A" stroke-width="10" stroke-linecap="round" opacity="0.75"/>
+  <path d="M 298 145 Q 346 256 298 367" fill="none" stroke="#B8781A" stroke-width="10" stroke-linecap="round" opacity="0.75"/>
+
+  <!-- Subtle green coin accent dot (bottom right) -->
+  <circle cx="370" cy="370" r="52" fill="#4CAF7D"/>
+  <text x="370" y="383" text-anchor="middle" font-family="Georgia, serif" font-size="42" font-weight="bold" fill="#FFF8EE">$</text>
+</svg>
