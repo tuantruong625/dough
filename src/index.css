@@ -49,82 +49,110 @@
 }
 
 :root {
-    --background: oklch(1 0 0);
-    --foreground: oklch(0.145 0 0);
-    --card: oklch(1 0 0);
-    --card-foreground: oklch(0.145 0 0);
-    --popover: oklch(1 0 0);
-    --popover-foreground: oklch(0.145 0 0);
-    --primary: oklch(0.205 0 0);
-    --primary-foreground: oklch(0.985 0 0);
-    --secondary: oklch(0.97 0 0);
-    --secondary-foreground: oklch(0.205 0 0);
-    --muted: oklch(0.97 0 0);
-    --muted-foreground: oklch(0.556 0 0);
-    --accent: oklch(0.97 0 0);
-    --accent-foreground: oklch(0.205 0 0);
-    --destructive: oklch(0.577 0.245 27.325);
-    --border: oklch(0.922 0 0);
-    --input: oklch(0.922 0 0);
-    --ring: oklch(0.708 0 0);
-    --chart-1: oklch(0.87 0 0);
-    --chart-2: oklch(0.556 0 0);
-    --chart-3: oklch(0.439 0 0);
-    --chart-4: oklch(0.371 0 0);
-    --chart-5: oklch(0.269 0 0);
+    /* Warm stone neutrals — low chroma, softened contrast */
+    --background: oklch(0.965 0.006 82);
+    --foreground: oklch(0.32 0.014 82);
+    --card: oklch(0.978 0.005 82);
+    --card-foreground: oklch(0.32 0.014 82);
+    --popover: oklch(0.98 0.005 82);
+    --popover-foreground: oklch(0.32 0.014 82);
+    --primary: oklch(0.36 0.018 82);
+    --primary-foreground: oklch(0.97 0.006 82);
+    --secondary: oklch(0.93 0.012 82);
+    --secondary-foreground: oklch(0.34 0.016 82);
+    --muted: oklch(0.925 0.01 82);
+    --muted-foreground: oklch(0.48 0.022 82);
+    --accent: oklch(0.915 0.014 82);
+    --accent-foreground: oklch(0.34 0.016 82);
+    --destructive: oklch(0.52 0.14 25);
+    --border: oklch(0.88 0.012 82);
+    --input: oklch(0.88 0.012 82);
+    --ring: oklch(0.58 0.02 82);
+    --chart-1: oklch(0.72 0.04 145);
+    --chart-2: oklch(0.62 0.035 250);
+    --chart-3: oklch(0.55 0.03 62);
+    --chart-4: oklch(0.5 0.028 305);
+    --chart-5: oklch(0.45 0.025 25);
     --radius: 0.625rem;
-    --sidebar: oklch(0.985 0 0);
-    --sidebar-foreground: oklch(0.145 0 0);
-    --sidebar-primary: oklch(0.205 0 0);
-    --sidebar-primary-foreground: oklch(0.985 0 0);
-    --sidebar-accent: oklch(0.97 0 0);
-    --sidebar-accent-foreground: oklch(0.205 0 0);
-    --sidebar-border: oklch(0.922 0 0);
-    --sidebar-ring: oklch(0.708 0 0);
+    --sidebar: oklch(0.958 0.007 82);
+    --sidebar-foreground: oklch(0.32 0.014 82);
+    --sidebar-primary: oklch(0.36 0.018 82);
+    --sidebar-primary-foreground: oklch(0.97 0.006 82);
+    --sidebar-accent: oklch(0.915 0.012 82);
+    --sidebar-accent-foreground: oklch(0.34 0.016 82);
+    --sidebar-border: oklch(0.88 0.012 82);
+    --sidebar-ring: oklch(0.58 0.02 82);
 }
 
 .dark {
-    --background: oklch(0.145 0 0);
-    --foreground: oklch(0.985 0 0);
-    --card: oklch(0.205 0 0);
-    --card-foreground: oklch(0.985 0 0);
-    --popover: oklch(0.205 0 0);
-    --popover-foreground: oklch(0.985 0 0);
-    --primary: oklch(0.922 0 0);
-    --primary-foreground: oklch(0.205 0 0);
-    --secondary: oklch(0.269 0 0);
-    --secondary-foreground: oklch(0.985 0 0);
-    --muted: oklch(0.269 0 0);
-    --muted-foreground: oklch(0.708 0 0);
-    --accent: oklch(0.269 0 0);
-    --accent-foreground: oklch(0.985 0 0);
-    --destructive: oklch(0.704 0.191 22.216);
-    --border: oklch(1 0 0 / 10%);
-    --input: oklch(1 0 0 / 15%);
-    --ring: oklch(0.556 0 0);
-    --chart-1: oklch(0.87 0 0);
-    --chart-2: oklch(0.556 0 0);
-    --chart-3: oklch(0.439 0 0);
-    --chart-4: oklch(0.371 0 0);
-    --chart-5: oklch(0.269 0 0);
-    --sidebar: oklch(0.205 0 0);
-    --sidebar-foreground: oklch(0.985 0 0);
-    --sidebar-primary: oklch(0.488 0.243 264.376);
-    --sidebar-primary-foreground: oklch(0.985 0 0);
-    --sidebar-accent: oklch(0.269 0 0);
-    --sidebar-accent-foreground: oklch(0.985 0 0);
-    --sidebar-border: oklch(1 0 0 / 10%);
-    --sidebar-ring: oklch(0.556 0 0);
+    --background: oklch(0.22 0.012 82);
+    --foreground: oklch(0.86 0.012 82);
+    --card: oklch(0.26 0.014 82);
+    --card-foreground: oklch(0.86 0.012 82);
+    --popover: oklch(0.27 0.014 82);
+    --popover-foreground: oklch(0.86 0.012 82);
+    --primary: oklch(0.8 0.014 82);
+    --primary-foreground: oklch(0.24 0.014 82);
+    --secondary: oklch(0.3 0.014 82);
+    --secondary-foreground: oklch(0.88 0.01 82);
+    --muted: oklch(0.3 0.014 82);
+    --muted-foreground: oklch(0.62 0.018 82);
+    --accent: oklch(0.32 0.016 82);
+    --accent-foreground: oklch(0.9 0.01 82);
+    --destructive: oklch(0.58 0.12 22);
+    --border: oklch(0.92 0.01 82 / 12%);
+    --input: oklch(0.92 0.01 82 / 14%);
+    --ring: oklch(0.52 0.02 82);
+    --chart-1: oklch(0.68 0.05 145);
+    --chart-2: oklch(0.58 0.045 250);
+    --chart-3: oklch(0.52 0.04 62);
+    --chart-4: oklch(0.48 0.038 305);
+    --chart-5: oklch(0.44 0.035 25);
+    --sidebar: oklch(0.24 0.014 82);
+    --sidebar-foreground: oklch(0.86 0.012 82);
+    --sidebar-primary: oklch(0.58 0.06 145);
+    --sidebar-primary-foreground: oklch(0.95 0.008 82);
+    --sidebar-accent: oklch(0.3 0.014 82);
+    --sidebar-accent-foreground: oklch(0.88 0.01 82);
+    --sidebar-border: oklch(0.92 0.01 82 / 12%);
+    --sidebar-ring: oklch(0.52 0.02 82);
 }
 
+/* Fractal noise tile for paper / film grain (fixed repeat) */
 @layer base {
   * {
     @apply border-border outline-ring/50;
-    }
-  body {
-    @apply bg-background text-foreground;
-    }
+  }
+
   html {
     @apply font-sans;
-    }
+    background-color: var(--background);
+  }
+
+  body {
+    @apply text-foreground antialiased;
+    position: relative;
+    z-index: 0;
+    min-height: 100%;
+    background-color: var(--background);
+  }
+
+  /* Sits above in-flow UI, below z-50 overlays (nav, dialogs) */
+  body::after {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: 1;
+    pointer-events: none;
+    opacity: 0.045;
+    mix-blend-mode: multiply;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='256' height='256'%3E%3Cfilter id='a'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23a)' opacity='0.55'/%3E%3C/svg%3E");
+    background-size: 220px 220px;
+    background-repeat: repeat;
+  }
+
+  html.dark body::after {
+    opacity: 0.07;
+    mix-blend-mode: soft-light;
+  }
 }
